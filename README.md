@@ -2,9 +2,8 @@
 
 Code and results of the paper
 
-> **Trace-driven evaluation of camera network controllers with certified hindsight bounds**
+> **Trace-driven evaluation of multi-agent directional wireless sensor networks with certified hindsight bounds**
 > Nguyen Van Son, Phenikaa University.
-> Submitted to *Simulation Modelling Practice and Theory* (Elsevier).
 
 ## Summary
 
