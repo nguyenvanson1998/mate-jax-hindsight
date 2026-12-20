@@ -3,7 +3,7 @@
 Code and results of the paper
 
 > **Trace-driven evaluation of multi-agent directional wireless sensor networks with certified hindsight bounds**
-> Nguyen Van Son, Phenikaa University.
+> Authors omitted for anonymous review.
 
 ## Summary
 
@@ -286,8 +286,8 @@ The MATE benchmark itself:
 
 MIT licence, see [`LICENSE`](LICENSE). The MATE environment (`mate/`, `examples/`, `docs/`, `scripts/`
 except `scripts/jax.*.sh`) is Copyright (c) 2022 Xuehai Pan; the additions (`mate_jax/`, `research/`,
-`tests/jax/`, `paper/`, `results/`) are Copyright (c) 2026 Nguyen Van Son.
+`tests/jax/`, `paper/`, `results/`) are Copyright (c) 2026 The authors of MATE-JAX.
 
 ## Contact
 
-Nguyen Van Son, Phenikaa University: son.nguyenvan@phenikaa-uni.edu.vn
+Contact details are omitted for anonymous review.
